@@ -1,2 +1,3 @@
-# Number-Guessing-Game
-Beginner-friendly Python number guessing game
+## Number Guessing Game (Python)
+
+A beginner-friendly Python game built using VS Code.
